@@ -23,18 +23,21 @@ A personal portfolio showcasing projects, technical skills, industry experience 
 
 I'm **Parmbir Singh Nandha**, a second-year **BSc Computer Science (AI)** student at **Brunel University of London**. I build practical software with a particular interest in cybersecurity, backend development and local-first AI.
 
-This website brings my work into one place, including security tools, retrieval-augmented generation (RAG) applications, robotics and community projects. It also highlights my information security experience on the **HS2 London Tunnels** project.
+This website brings my work into one place, including security tools, retrieval-augmented generation (RAG) applications, hackathon projects, robotics and community work. It also highlights my information security experience on the **HS2 London Tunnels** project.
 
-I'm seeking a **12-month placement in 2027**, with interests spanning cybersecurity, software engineering and AI/data roles.
+I'm seeking a **12-month placement starting in summer 2027**, with interests spanning cybersecurity, software engineering and AI/data roles.
 
 ## Website features
 
-- **Responsive, single-page layout** with mobile navigation.
-- **Dark and light modes** with a saved theme preference.
-- **Filterable project cards** covering security, AI, backend, Java and design.
-- **Interactive details** including a terminal-style hero, scroll progress, animations and hover effects.
+- **Responsive, single-page layout** with a full-screen mobile menu.
+- **Dark and light modes** with a saved theme preference (dark by default).
+- **Ten filterable project cards** covering AI, security, backend, Java and design, with live result counts for screen readers.
+- **Skills, experience timeline, leadership, education and certifications** sections, plus a recruiter FAQ.
+- **One-click CV download** and a copy-email button in the contact section.
+- **Interactive details** including a terminal-style hero, scroll progress, count-up highlights, animations and hover effects.
 - **Accessibility considerations** including semantic markup, visible keyboard focus, a skip link and reduced-motion handling.
-- **Social sharing metadata** and a custom `404.html` page.
+- **Search and social metadata**: description, canonical URL, Open Graph image, and Person and FAQ structured data (JSON-LD).
+- A custom **`404.html`** page.
 
 The design uses a **ruby, charcoal and silver** palette with Geist and Geist Mono typography.
 
@@ -44,11 +47,12 @@ These projects are **showcased by this website**; they are not all implemented i
 
 | Project | Focus | Link |
 | --- | --- | --- |
+| **Rotara** | NASA Space Apps 2026 (team lead): crop-rotation decision support from 25 years of NASA climate data | [Source](https://github.com/Valorz1/field-shift) |
 | **HookLine** | Python phishing email analysis, authentication checks and suspicious-link investigation | [Source](https://github.com/Valorz1/hookline) |
-| **NetValor** | UK-focused financial education with a RAG-powered assistant; under development | [Source](https://github.com/Valorz1/NetValor) |
+| **NetValor** | UK financial education with a cited RAG co-pilot; FastAPI back end built, Next.js front end planned | [Source](https://github.com/Valorz1/NetValor) |
 | **The Archive** | Local-first document Q&A with citations using LlamaIndex, ChromaDB and Ollama | [Source](https://github.com/Valorz1/rag-chatbot) |
-| **UK Tick Tracker** | FastAPI backend for cleaned tick-sighting data, filtering and reporting | [Source](https://github.com/Valorz1/uk-tick-tracker-backend) |
-| **Hillingdon ReportHub** | Hackathon-built council issue reporting and triage; recognised by Microsoft | [Source](https://github.com/Valorz1/Hillingdon-ReportHub) |
+| **UK Tick Tracker** | FastAPI backend for cleaned tick-sighting data, filtering and reporting, with 56 tests | [Source](https://github.com/Valorz1/uk-tick-tracker-backend) |
+| **ReportHub** | Hillingdon x Brunel Hackathon 2026 council reporting system (I led the UI/UX design); recognised by Microsoft | [Source](https://github.com/Valorz1/Hillingdon-ReportHub) |
 | **Spybot** | Java-based Raspberry Pi SwiftBot project with Morse-code messaging | Featured on the website |
 | **Brunel Cyber Security Society** | Website design and committee collaboration | [Visit site](https://brunelcs.org) |
 
@@ -100,7 +104,9 @@ The script uses Tailwind CSS 3.4.16 through `npx`, reads `src/input.css` and wri
 my-portfolio/
 ├── index.html             # Main portfolio and JavaScript interactions
 ├── 404.html               # Custom not-found page
+├── .nojekyll              # Tells GitHub Pages to serve files as-is
 ├── assets/
+│   ├── Parmbir-Nandha-CV.pdf  # CV linked from the site
 │   ├── og-image.png       # Social sharing / preview image
 │   ├── projects/          # Project screenshots
 │   └── tailwind.css       # Compiled Tailwind styles
@@ -115,7 +121,7 @@ my-portfolio/
 
 Because this is a static site, it can be hosted on **GitHub Pages**, Netlify, Vercel or another static-file host. Publish the repository root so `index.html` and the `assets/` directory are served together.
 
-Before publishing, update the Open Graph image URL in `index.html` to an **absolute public URL** so link previews work consistently.
+The site is published with GitHub Pages at **https://valorz1.github.io/my-portfolio/**. The canonical, `og:url` and `og:image` tags in `index.html`, and the `/my-portfolio/` paths in `404.html`, use that address, so update them if the site moves.
 
 ## Contact
 

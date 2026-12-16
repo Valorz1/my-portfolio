@@ -31,7 +31,7 @@ I'm seeking a **12-month placement starting in summer 2027**, with interests spa
 
 - **Responsive, single-page layout** with a full-screen mobile menu.
 - **Dark and light modes** with a saved theme preference (dark by default).
-- **Ten filterable project cards** covering AI, security, backend, Java and design, with live result counts for screen readers.
+- **Eleven filterable project cards** covering AI, security, backend, Java and design, with live result counts for screen readers.
 - **Skills, experience timeline, leadership, education and certifications** sections, plus a recruiter FAQ.
 - **One-click CV download** and a copy-email button in the contact section.
 - **Interactive details** including a terminal-style hero, scroll progress, count-up highlights, animations and hover effects.
@@ -49,6 +49,7 @@ These projects are **showcased by this website**; they are not all implemented i
 | --- | --- | --- |
 | **Rotara** | NASA Space Apps 2026 (team lead): crop-rotation decision support from 25 years of NASA climate data | [Source](https://github.com/Valorz1/field-shift) |
 | **HookLine** | Python phishing email analysis, authentication checks and suspicious-link investigation | [Source](https://github.com/Valorz1/hookline) |
+| **Home Security Lab** | Nessus vulnerability assessment of two Linux VMs, an audit report and Ansible hardening verified by rescan | [Source](https://github.com/Valorz1/home-security-lab) |
 | **NetValor** | UK financial education with a cited RAG co-pilot; FastAPI back end built, Next.js front end planned | [Source](https://github.com/Valorz1/NetValor) |
 | **The Archive** | Local-first document Q&A with citations using LlamaIndex, ChromaDB and Ollama | [Source](https://github.com/Valorz1/rag-chatbot) |
 | **UK Tick Tracker** | FastAPI backend for cleaned tick-sighting data, filtering and reporting, with 56 tests | [Source](https://github.com/Valorz1/uk-tick-tracker-backend) |

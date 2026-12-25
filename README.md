@@ -53,9 +53,9 @@ These projects are **showcased by this website**; they are not all implemented i
 | **NetValor** | UK financial education with a cited RAG co-pilot; FastAPI back end built, Next.js front end planned | [Source](https://github.com/Valorz1/NetValor) |
 | **The Archive** | Local-first document Q&A with citations using LlamaIndex, ChromaDB and Ollama | [Source](https://github.com/Valorz1/rag-chatbot) |
 | **UK Tick Tracker** | FastAPI backend for cleaned tick-sighting data, filtering and reporting, with 56 tests | [Source](https://github.com/Valorz1/uk-tick-tracker-backend) |
-| **ReportHub** | Hillingdon x Brunel Hackathon 2026 council reporting system (I led the UI/UX design); recognised by Microsoft | [Source](https://github.com/Valorz1/Hillingdon-ReportHub) |
+| **ReportHub** | Hillingdon x Brunel Hackathon 2026 council reporting system (I led the UI/UX design). Presented to judges from Hillingdon Council, Microsoft, Brunel and ICS.AI. | [Source](https://github.com/Valorz1/Hillingdon-ReportHub) |
 | **Spybot** | Java-based Raspberry Pi SwiftBot project with Morse-code messaging | Featured on the website |
-| **Brunel Cyber Security Society** | Website design and committee collaboration | [Visit site](https://brunelcs.org) |
+| **Brunel Cyber Security Society** | Designed the society's website in Figma and built it in HTML, CSS and JavaScript, with support from two committee members. | [Visit site](https://brunelcs.org) |
 
 There are more projects and details in the **Work** section of the portfolio.
 

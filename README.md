@@ -21,7 +21,7 @@ A personal portfolio showcasing projects, technical skills, industry experience 
 
 ## About
 
-I'm **Parmbir Singh Nandha**, a second-year **BSc Computer Science (AI)** student at **Brunel University of London**. I build practical software with a particular interest in cybersecurity, backend development and local-first AI.
+I'm **Parmbir Singh Nandha**, a second-year **BSc Computer Science** student at **Brunel University of London**. I build practical software with a particular interest in cybersecurity, backend development and local-first AI.
 
 This website brings my work into one place, including security tools, retrieval-augmented generation (RAG) applications, hackathon projects, robotics and community work. It also highlights my information security experience on the **HS2 London Tunnels** project.
 

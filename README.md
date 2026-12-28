@@ -116,12 +116,12 @@ my-portfolio/
 │   ├── app.js             # Built React bundle (generated)
 │   └── tailwind.css       # Compiled Tailwind styles (generated)
 ├── src/
-│   ├── index.html         # Page template: metadata, FAQ data for search engines, theme styles
+│   ├── template.html      # Page template: metadata, FAQ data for search engines, theme styles
 │   ├── App.jsx            # Page layout and theme
 │   ├── main.jsx           # Starts React in the browser
 │   ├── sections/          # One component per page section
+│   ├── components/        # Shared parts: icons, tags, terminal, hero background
 │   ├── projects.js        # Project card content
-│   ├── ui.jsx             # Small shared components
 │   ├── effects.js         # Scroll and hover motion
 │   └── input.css          # Tailwind CSS entry point
 ├── build.mjs              # Bundles React and renders index.html
@@ -134,7 +134,7 @@ my-portfolio/
 
 Because this is a static site, it can be hosted on **GitHub Pages**, Netlify, Vercel or another static-file host. Publish the repository root so `index.html` and the `assets/` directory are served together.
 
-The site is published with GitHub Pages at **https://valorz1.github.io/my-portfolio/**. The canonical, `og:url` and `og:image` tags in `src/index.html`, and the `/my-portfolio/` paths in `404.html`, use that address, so update them if the site moves.
+The site is published with GitHub Pages at **https://valorz1.github.io/my-portfolio/**. The canonical, `og:url` and `og:image` tags in `src/template.html`, and the `/my-portfolio/` paths in `404.html`, use that address, so update them if the site moves.
 
 ## Contact
 

@@ -1,4 +1,4 @@
-import { Question } from '../ui.jsx';
+import { Question } from '../components/ui.jsx';
 
 export default function Faq() {
   return (

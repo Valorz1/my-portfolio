@@ -1,4 +1,4 @@
-import { Icon } from '../ui.jsx';
+import { Icon } from '../components/ui.jsx';
 
 export default function Footer() {
   return (

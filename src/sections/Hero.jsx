@@ -1,6 +1,6 @@
-import { Icon } from '../ui.jsx';
-import Field from './Field.jsx';
-import Terminal from './Terminal.jsx';
+import { Icon } from '../components/ui.jsx';
+import Field from '../components/Field.jsx';
+import Terminal from '../components/Terminal.jsx';
 
 export default function Hero({ dark }) {
   return (

@@ -1,4 +1,4 @@
-import { Icon, SkillCard, Tags } from '../ui.jsx';
+import { Icon, SkillCard, Tags } from '../components/ui.jsx';
 
 export default function Skills() {
   return (

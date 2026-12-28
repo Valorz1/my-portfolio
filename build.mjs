@@ -11,8 +11,8 @@ const { createElement } = await import('react');
 const { renderToString } = await import('react-dom/server');
 const { default: App } = await import('./node_modules/.cache/App.mjs');
 
-const template = readFileSync('src/index.html', 'utf8');
-if (!template.includes('<!--app-->')) throw new Error('src/index.html is missing its <!--app--> placeholder');
+const template = readFileSync('src/template.html', 'utf8');
+if (!template.includes('<!--app-->')) throw new Error('src/template.html is missing its <!--app--> placeholder');
 const page = template
   .replace(/^<!doctype html>/i, '$&\n<!-- Built file: edit src/ and run "npm run build" -->')
   .replace('<!--app-->', () => renderToString(createElement(App)));

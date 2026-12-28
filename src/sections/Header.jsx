@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Icon } from '../ui.jsx';
+import { Icon } from '../components/ui.jsx';
 
 const LINKS = [
   { id: 'work', label: 'Work', number: '01' },

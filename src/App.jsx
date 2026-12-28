@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { startEffects } from './effects.js';
-import { Icon } from './ui.jsx';
+import { Icon } from './components/ui.jsx';
 import Contact from './sections/Contact.jsx';
 import Experience from './sections/Experience.jsx';
 import Faq from './sections/Faq.jsx';
@@ -17,7 +17,7 @@ import Tapes from './sections/Tapes.jsx';
 export default function App() {
   const [dark, setDark] = useState(true);
 
-  // The script in index.html applies the saved theme before first paint; read it back here
+  // The script in template.html applies the saved theme before first paint; read it back here
   useEffect(() => { setDark(document.documentElement.classList.contains('dark')); }, []);
   useEffect(() => startEffects(), []);
 

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { reducedMotion } from '../effects.js';
 import { projects } from '../projects.js';
-import { Icon, Tags } from '../ui.jsx';
+import { Icon, Tags } from '../components/ui.jsx';
 
 const FILTERS = [['all', 'All'], ['ai', 'AI'], ['security', 'Security'], ['backend', 'Backend'], ['java', 'Java'], ['design', 'Design']];
 const matches = (project, filter) => filter === 'all' || project.tags.includes(filter);

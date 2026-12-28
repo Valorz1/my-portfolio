@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Icon } from '../ui.jsx';
+import { Icon } from '../components/ui.jsx';
 
 const EMAIL = 'nparmbir1@gmail.com';
 

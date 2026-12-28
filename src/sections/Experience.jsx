@@ -1,4 +1,4 @@
-import { Certificate, Icon, Tags } from '../ui.jsx';
+import { Certificate, Icon, Tags } from '../components/ui.jsx';
 
 export default function Experience() {
   return (

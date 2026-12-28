@@ -9,6 +9,7 @@
 A personal portfolio showcasing projects, technical skills, industry experience and the things I'm building next.
 
 [![HTML5](https://img.shields.io/badge/HTML5-181818?style=flat-square&logo=html5&logoColor=E34F26)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-181818?style=flat-square&logo=tailwindcss&logoColor=06B6D4)](https://tailwindcss.com/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License: MIT](https://img.shields.io/badge/License-MIT-D91B24?style=flat-square)](LICENSE)
@@ -61,14 +62,15 @@ There are more projects and details in the **Work** section of the portfolio.
 
 ## Built with
 
-This portfolio is a **static website**—it is not a React or Next.js app and it doesn't require a backend.
+This portfolio is a **React app rendered to a static page**. The build writes the full HTML into `index.html`, so the content is there before JavaScript loads, and it doesn't require a backend.
 
 | Technology | Purpose |
 | --- | --- |
-| **HTML5** | Page structure and content |
+| **React 19** | Page sections, theme toggle, mobile menu, project filters and terminal |
+| **esbuild** | Bundles the React code into `assets/app.js` |
 | **Tailwind CSS v3** | Utility styling, compiled to `assets/tailwind.css` |
 | **Custom CSS** | Theme tokens, transitions and visual details |
-| **Vanilla JavaScript** | Theme toggle, navigation, filtering, scroll effects and interactions |
+| **Vanilla JavaScript** | Scroll effects, canvas animation and hover motion |
 | **Geist / Geist Mono** | Typography via Google Fonts |
 | **Phosphor Icons** | Interface icons via CDN |
 
@@ -81,7 +83,7 @@ git clone https://github.com/Valorz1/my-portfolio.git
 cd my-portfolio
 ```
 
-The compiled stylesheet is already included, so **no build step is required just to view the site**. Open `index.html` in a browser, or serve it locally:
+The built page, script and stylesheet are already included, so **no build step is required just to view the site**. Open `index.html` in a browser, or serve it locally:
 
 ```bash
 python -m http.server 8000
@@ -89,32 +91,42 @@ python -m http.server 8000
 
 Then visit **http://localhost:8000**.
 
-### Making style changes
+### Making changes
 
-If you modify the Tailwind classes in the HTML or the source stylesheet, regenerate the compiled CSS using Node.js and npm:
+Edit the files in `src/`, not the root `index.html`, which every build overwrites. Then rebuild using Node.js and npm:
 
 ```bash
-npm run build:css
+npm install   # first time only
+npm run build
 ```
 
-The script uses Tailwind CSS 3.4.16 through `npx`, reads `src/input.css` and writes the minified result to `assets/tailwind.css`.
+This writes `index.html`, `assets/app.js` and `assets/tailwind.css`. Commit them with your source changes, because GitHub Pages serves the built files.
 
 ## Project structure
 
 ```text
 my-portfolio/
-├── index.html             # Main portfolio and JavaScript interactions
+├── index.html             # Built page (generated, don't edit)
 ├── 404.html               # Custom not-found page
 ├── .nojekyll              # Tells GitHub Pages to serve files as-is
 ├── assets/
 │   ├── Parmbir-Nandha-CV.pdf  # CV linked from the site
 │   ├── og-image.png       # Social sharing / preview image
 │   ├── projects/          # Project screenshots
-│   └── tailwind.css       # Compiled Tailwind styles
+│   ├── app.js             # Built React bundle (generated)
+│   └── tailwind.css       # Compiled Tailwind styles (generated)
 ├── src/
+│   ├── index.html         # Page template: metadata, FAQ data for search engines, theme styles
+│   ├── App.jsx            # Page layout and theme
+│   ├── main.jsx           # Starts React in the browser
+│   ├── sections/          # One component per page section
+│   ├── projects.js        # Project card content
+│   ├── ui.jsx             # Small shared components
+│   ├── effects.js         # Scroll and hover motion
 │   └── input.css          # Tailwind CSS entry point
+├── build.mjs              # Bundles React and renders index.html
 ├── tailwind.config.js     # Theme extensions and content paths
-├── package.json          # CSS build script
+├── package.json           # Dependencies and build scripts
 └── LICENSE               # MIT License
 ```
 
@@ -122,7 +134,7 @@ my-portfolio/
 
 Because this is a static site, it can be hosted on **GitHub Pages**, Netlify, Vercel or another static-file host. Publish the repository root so `index.html` and the `assets/` directory are served together.
 
-The site is published with GitHub Pages at **https://valorz1.github.io/my-portfolio/**. The canonical, `og:url` and `og:image` tags in `index.html`, and the `/my-portfolio/` paths in `404.html`, use that address, so update them if the site moves.
+The site is published with GitHub Pages at **https://valorz1.github.io/my-portfolio/**. The canonical, `og:url` and `og:image` tags in `src/index.html`, and the `/my-portfolio/` paths in `404.html`, use that address, so update them if the site moves.
 
 ## Contact
 

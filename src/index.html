@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parmbir Singh Nandha · Cyber security, software and AI</title>
+  <meta name="description" content="Parmbir Singh Nandha is a second year Computer Science student at Brunel University of London, seeking a 12 month placement from summer 2027 in software engineering, AI or cyber security. He builds Python and Java software, from security tools to RAG apps.">
+  <meta name="author" content="Parmbir Singh Nandha">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#181818">
+
+  <!-- Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Parmbir Singh Nandha · Computer Science student">
+  <meta property="og:description" content="Computer Science student at Brunel University of London, seeking a 12 month placement from summer 2027. Security tools, RAG apps and NASA climate data, built in Python and Java.">
+  <!-- Absolute URLs: LinkedIn and chat apps need them to show the preview. Update if the site moves. -->
+  <link rel="canonical" href="https://valorz1.github.io/my-portfolio/">
+  <meta property="og:url" content="https://valorz1.github.io/my-portfolio/">
+  <meta property="og:image" content="https://valorz1.github.io/my-portfolio/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Parmbir Singh Nandha. I build software you can trust.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23181818'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='32' font-weight='700' letter-spacing='-2.5'%3E%3Ctspan fill='%23F2F2F2'%3EP%3C/tspan%3E%3Ctspan fill='%23D91B24'%3E/%3C/tspan%3E%3Ctspan fill='%23F2F2F2'%3EN%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+
+  <!-- Theme before paint: saved choice, else dark (the Ruby Charcoal palette) -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var dark = true;
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved) dark = saved === 'dark';
+      } catch (e) {}
+      if (dark) root.classList.add('dark');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+
+  <style>
+    /* ---------- Ruby · Charcoal · Twilight ---------- */
+    :root {
+      --ruby: #D91B24;
+      --wine: #761F21;
+      --silver: #C4C4C4;
+      --bg: #FFFFFF;
+      --surface: #F6F6F6;
+      --surface-2: #EDEDED;
+      --line: #E2E2E2;
+      --fg: #141414;
+      --muted: #4F4F4F;
+      --subtle: #767676;
+      --nav: rgba(255, 255, 255, 0.72);
+      --panel: rgba(255, 255, 255, 0.95);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      color-scheme: light;
+    }
+    .dark {
+      --bg: #181818;
+      --surface: #1F1F1F;
+      --surface-2: #272727;
+      --line: #313131;
+      --fg: #F4F4F4;
+      --muted: #C4C4C4;
+      --subtle: #8E8E8E;
+      --nav: rgba(31, 31, 31, 0.72);
+      --panel: rgba(24, 24, 24, 0.95);
+      color-scheme: dark;
+    }
+
+    body { background: var(--bg); color: var(--fg); font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    ::selection { background: var(--ruby); color: #FFFFFF; }
+    h1, h2, h3, h4, h5, h6 { text-wrap: balance; }
+    p, li, dd, summary { text-wrap: pretty; }
+
+    /* ---------- Named text styles (B1) ---------- */
+    .heading-1 { font-size: 2.25rem; line-height: 2.5rem; font-weight: 600; letter-spacing: -0.025em; }
+    .heading-2 { font-size: 1.875rem; line-height: 2.25rem; font-weight: 600; letter-spacing: -0.02em; }
+    .heading-3 { font-size: 1.875rem; line-height: 2.25rem; font-weight: 600; letter-spacing: -0.02em; }
+    .heading-6 { font-size: 1.25rem; line-height: 1.75rem; font-weight: 600; }
+    @media (min-width: 768px) {
+      .heading-1 { font-size: 3.75rem; line-height: 1; }
+      .heading-2 { font-size: 3rem; line-height: 1; }
+      .heading-3 { font-size: 2.25rem; line-height: 2.5rem; }
+    }
+    .title-2 { font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; }
+    .title-3 { font-size: 1rem; line-height: 1.5rem; font-weight: 500; }
+    .title-4 { font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; }
+    .body-3 { font-size: 1rem; line-height: 1.5rem; font-weight: 400; }
+    .body-5 { font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; }
+    .body-6 { font-size: 0.875rem; line-height: 1.25rem; font-weight: 400; }
+    .body-7 { font-size: 1.125rem; line-height: 1.75rem; font-weight: 400; }
+    .button-md { font-size: 1rem; line-height: 1.5rem; font-weight: 600; }
+    .button-sm { font-size: 0.875rem; line-height: 1.25rem; font-weight: 600; }
+    .caption-1 { font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; }
+    .caption-3 { font-size: 0.75rem; line-height: 1rem; font-weight: 600; }
+    .caption-4 { font-size: 0.75rem; line-height: 1rem; font-weight: 500; }
+    .caption-5 { font-size: 0.75rem; line-height: 1rem; font-weight: 400; }
+    .eyebrow { font-size: 0.75rem; line-height: 1rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+
+    /* ---------- Hero heading gradient (text only, B5) ---------- */
+    .hero-gradient {
+      background-image: linear-gradient(90deg, #000000, #666666);
+      -webkit-background-clip: text; background-clip: text;
+      color: transparent;
+    }
+    .dark .hero-gradient { background-image: linear-gradient(90deg, #FFFFFF, #9B9B9B); }
+
+    /* ---------- Scroll reveal (B7) ---------- */
+    .js [data-reveal] {
+      opacity: 0; transform: translateY(32px);
+      transition: opacity 700ms var(--ease), transform 700ms var(--ease);
+    }
+    .js [data-reveal].is-in { opacity: 1; transform: none; }
+
+    /* ---------- Hero entrance ---------- */
+    @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+    .js .rise { opacity: 0; animation: rise 800ms var(--ease) forwards; animation-delay: calc(var(--d, 0) * 90ms + 100ms); }
+
+    /* ---------- Buttons ---------- */
+    .btn { position: relative; isolation: isolate; overflow: hidden; transition: transform 500ms var(--ease), background-color 300ms var(--ease), color 300ms var(--ease), border-color 300ms var(--ease); }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--ruby); color: #FFFFFF; }
+    .btn-primary:hover { background: var(--wine); }
+    .btn-fill::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--ruby); transform: scaleY(0); transform-origin: bottom; transition: transform 500ms var(--ease); }
+    .btn-fill:hover::before { transform: scaleY(1); }
+    .btn-fill:hover { color: #FFFFFF; border-color: var(--ruby); }
+    .btn .nudge-down, .btn .nudge-right { transition: transform 500ms var(--ease); }
+    .btn:hover .nudge-down { transform: translateY(3px); }
+    .btn:hover .nudge-right { transform: translateX(4px); }
+    @keyframes drop { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(3px); } }
+    .btn:hover .bounce { animation: drop 700ms var(--ease) infinite; }
+
+    /* ---------- Marquee tapes ---------- */
+    .tape-track { will-change: transform; }
+
+    /* ---------- Terminal ---------- */
+    .t-key { color: var(--subtle); }
+    .t-str { color: var(--fg); }
+    .t-ruby { color: var(--ruby); }
+    .t-mut { color: var(--subtle); }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cursor { display: inline-block; width: 8px; height: 16px; vertical-align: -3px; background: var(--ruby); animation: blink 1s steps(1) infinite; }
+    .t-line { animation: rise 400ms var(--ease) both; }
+
+    /* ---------- Tagline words (B11) ---------- */
+    .word { opacity: 0.28; transition: opacity 500ms var(--ease); }
+    .word.on { opacity: 1; }
+    .word.key { color: var(--ruby); }
+
+    /* ---------- Project cards ---------- */
+    .card { transition: transform 500ms var(--ease), border-color 300ms var(--ease), opacity 400ms var(--ease); transform-style: preserve-3d; }
+    .card:hover { border-color: var(--ruby); }
+    .card .tile { transition: background-color 300ms var(--ease), color 300ms var(--ease); }
+    .card:hover .tile { background: var(--wine); color: var(--silver); }
+    .card:hover .tile-label { color: #FFFFFF; border-color: rgba(255, 255, 255, 0.3); }
+    .card .shot { transition: transform 700ms var(--ease); }
+    .card:hover .shot { transform: scale(1.04); }
+    .proj.is-out .card { opacity: 0; transform: scale(0.96); }
+    .filter-btn[aria-pressed="true"] { background: var(--ruby); border-color: var(--ruby); color: #FFFFFF; }
+    .filter-btn[aria-pressed="true"] .count { color: #FFFFFF; opacity: 0.8; }
+
+    /* ---------- Skill cards ---------- */
+    .skill .icon-box { transition: transform 500ms var(--ease), background-color 300ms var(--ease), color 300ms var(--ease); }
+    .skill:hover .icon-box { transform: rotate(-8deg) scale(1.08); background: var(--ruby); color: #FFFFFF; }
+    .skill { transition: transform 500ms var(--ease), border-color 300ms var(--ease); }
+    .skill:hover { transform: translateY(-4px); border-color: var(--ruby); }
+
+    /* ---------- Timeline ---------- */
+    .tl-dot { left: -30px; transition: transform 500ms var(--ease), background-color 300ms var(--ease), border-color 300ms var(--ease); }
+    @media (min-width: 768px) { .tl-dot { left: -38px; } }
+    .tl-dot.lit { background: var(--ruby); border-color: var(--ruby); transform: scale(1.25); }
+
+    /* ---------- FAQ ---------- */
+    summary { list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    details .faq-icon { transition: transform 500ms var(--ease), color 300ms var(--ease); }
+    details[open] .faq-icon { transform: rotate(45deg); color: var(--ruby); }
+    details[open] > p { animation: rise 500ms var(--ease) both; }
+    summary:hover { color: var(--ruby); }
+    summary { transition: color 300ms var(--ease); }
+
+    /* ---------- Mobile menu (B7) ---------- */
+    #menu { opacity: 0; pointer-events: none; transition: opacity 500ms var(--ease); }
+    #menu.open { opacity: 1; pointer-events: auto; }
+    .menu-item { opacity: 0; transform: translateY(24px); transition: opacity 500ms var(--ease), transform 500ms var(--ease); }
+    #menu.open .menu-item { opacity: 1; transform: none; transition-delay: min(calc(var(--i) * 60ms), 400ms); }
+    .bar { position: absolute; left: 50%; top: 50%; width: 16px; height: 1.5px; margin-left: -8px; border-radius: 2px; background: currentColor; transition: transform 500ms var(--ease); }
+    .bar-1 { transform: translateY(-4px); }
+    .bar-2 { transform: translateY(4px); }
+    [aria-expanded="true"] .bar-1 { transform: translateY(0) rotate(45deg); }
+    [aria-expanded="true"] .bar-2 { transform: translateY(0) rotate(-45deg); }
+
+    /* ---------- Misc motion ---------- */
+    @keyframes ping { 75%, 100% { transform: scale(2.4); opacity: 0; } }
+    .ping { animation: ping 1.8s var(--ease) infinite; }
+    @keyframes cue { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(8px); } }
+    .cue { animation: cue 1.8s var(--ease) infinite; }
+    #to-top { opacity: 0; transform: translateY(16px) scale(0.9); pointer-events: none; transition: opacity 500ms var(--ease), transform 500ms var(--ease), background-color 300ms var(--ease); }
+    #to-top.show { opacity: 1; transform: none; pointer-events: auto; }
+    [data-magnetic] { transition: transform 500ms var(--ease), background-color 300ms var(--ease), color 300ms var(--ease), border-color 300ms var(--ease); }
+
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js [data-reveal] { transform: none; }
+      .js .rise { animation: none; opacity: 1; }
+      .menu-item, .proj.is-out .card { transform: none !important; }
+      .bar, details .faq-icon, .btn-fill::before { transition: none; }
+      .ping, .cue, .cursor, .btn:hover .bounce, details[open] > p, .t-line { animation: none; }
+      .card:hover .shot, .skill:hover, .skill:hover .icon-box, .btn:hover .nudge-down, .btn:hover .nudge-right { transform: none; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Parmbir Singh Nandha",
+    "jobTitle": "Computer Science student",
+    "email": "mailto:nparmbir1@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Brunel University of London" },
+    "sameAs": ["https://github.com/Valorz1", "https://www.linkedin.com/in/parmbir-nandha"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "When can you start a placement?", "acceptedAnswer": { "@type": "Answer", "text": "I'm looking for a 12 month placement starting in summer 2027." } },
+      { "@type": "Question", "name": "Which areas are you interested in?", "acceptedAnswer": { "@type": "Answer", "text": "Software engineering, AI and cyber security. I'm especially interested in security operations and identity and access management, and I'm building my software and machine learning experience through projects like NetValor and The Archive." } },
+      { "@type": "Question", "name": "Where are you based?", "acceptedAnswer": { "@type": "Answer", "text": "London. I'm happy to commute or relocate for the right placement." } },
+      { "@type": "Question", "name": "Which languages are you strongest in?", "acceptedAnswer": { "@type": "Answer", "text": "Python and Java, and I'm familiar with C++, SQL and JavaScript. Python is the one I reach for first, and Java is where I've done the most structured testing. I'm learning TypeScript, React and Next.js, which I've used on Rotara's front end." } },
+      { "@type": "Question", "name": "Do you write tests?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Spybot had JUnit tests and a hardware test plan, the UK Tick Tracker backend has 56 tests written with PyTest, NetValor's back end runs its tests in GitHub Actions whenever back end code changes, and HookLine measures its own detection accuracy with automated batch tests." } },
+      { "@type": "Question", "name": "Have you worked in a professional team?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. I was an Information Security Intern at SCS Railways from June to August 2026. I supported a passwordless rollout to about 1,000 staff, configured conditional access in Microsoft Entra ID and investigated suspicious sign ins with Defender. I then completed a virtual AI/ML programme (simulation) with ArithMatrix in September and October 2026." } },
+      { "@type": "Question", "name": "What do you do outside your degree?", "acceptedAnswer": { "@type": "Answer", "text": "I co-founded Brunel's Cyber Security Society and I'm its Treasurer, I designed the society's website in Figma and built it in HTML, CSS and JavaScript with support from two committee members, I lead and co-lead weekly sessions for first year students as a PAL Leader, and I've been appointed as a Widening Access Student Ambassador." } },
+      { "@type": "Question", "name": "What is your degree result so far?", "acceptedAnswer": { "@type": "Answer", "text": "I finished Year 1 of BSc (Hons) Computer Science at Brunel University of London with an average equivalent to a 2:1 (provisional), including an A* in Software Implementation and an A+ in Software Design. I'm aiming for a First." } },
+      { "@type": "Question", "name": "Can I see your code?", "acceptedAnswer": { "@type": "Answer", "text": "Most of my projects are public on GitHub at github.com/Valorz1." } },
+      { "@type": "Question", "name": "Are you open to hackathons and side projects?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. I led a team of six at NASA Space Apps 2026 to build Rotara, which was named a Global Nominee, and I led the UI/UX design for a team of four at the Hillingdon x Brunel Hackathon 2026, where we presented our project, ReportHub, to judges from Hillingdon Council, Microsoft, Brunel and ICS.AI. I'm always up for the next one." } }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="assets/tailwind.css">
+  <script src="assets/app.js" defer></script>
+</head>
+
+<body class="min-h-screen overflow-x-hidden">
+  <div id="root"><!--app--></div>
+</body>
+</html>

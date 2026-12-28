@@ -1,6 +1,6 @@
 /** Tailwind build config. Rebuild the stylesheet with: npm run build:css */
 module.exports = {
-  content: ['./index.html', './404.html'],
+  content: ['./src/**/*.{html,js,jsx}', './404.html'],
   darkMode: 'class',
   theme: {
     extend: {

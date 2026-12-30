@@ -3,7 +3,7 @@ import { reducedMotion } from '../effects.js';
 import { projects } from '../projects.js';
 import { Icon, Tags } from '../components/ui.jsx';
 
-const FILTERS = [['all', 'All'], ['ai', 'AI'], ['security', 'Security'], ['backend', 'Backend'], ['java', 'Java'], ['design', 'Design']];
+const FILTERS = [['all', 'All'], ['ai', 'AI'], ['security', 'Security'], ['backend', 'Backend'], ['java', 'Java and C++'], ['design', 'Design']];
 const matches = (project, filter) => filter === 'all' || project.tags.includes(filter);
 const count = (filter) => projects.filter((project) => matches(project, filter)).length;
 
@@ -59,7 +59,7 @@ export default function Projects() {
       <div data-reveal className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-[680px]">
           <p className="eyebrow text-subtle"><span className="text-ruby">01</span> / <span data-scramble>Selected work</span></p>
-          <h2 className="mt-3 heading-3">Eleven projects, from security tools to robots</h2>
+          <h2 className="mt-3 heading-3">Twelve projects, from security tools to a chess engine</h2>
           <p className="mt-4 body-3 text-muted">Each one taught me something I now use by default: test early, keep the scope honest, and make the output easy to check.</p>
         </div>
         <div role="group" aria-label="Filter projects" className="flex flex-wrap gap-2">

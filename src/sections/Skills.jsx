@@ -25,7 +25,7 @@ export default function Skills() {
             The Archive: LlamaIndex retrieval over a ChromaDB vector store with BGE embeddings. NetValor: my own retrieval and grounding code over ChromaDB, with cited answers. Both run local models through Ollama.
           </SkillCard>
           <SkillCard icon="file-ts" title="Learning: TypeScript, React and Next.js">
-            Still learning these. I've used them on Rotara's front end, and they're next for NetValor's front end.
+            Still learning these. I've used them on Rotara's front end and NetValor's sign up and log in pages.
           </SkillCard>
           <li data-reveal className="skill rounded-2xl border border-line bg-surface p-6 md:col-span-2 lg:col-span-3">
             <span className="icon-box grid h-12 w-12 place-items-center rounded-xl bg-surface-2 text-ruby"><Icon name="toolbox" className="text-2xl" /></span>

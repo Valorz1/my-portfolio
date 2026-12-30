@@ -40,7 +40,7 @@ export const projects = [
    |  /\_/  \_/
    |_/
    +--------------------`,
-    text: 'An open source personal finance learning app for the UK. The back end is built: a FastAPI API whose RAG co-pilot answers from the lessons with cited sources, using ChromaDB and local models through Ollama, while a Python calculation engine works out the numbers. The Next.js front end is planned from my Figma designs.',
+    text: 'An open source personal finance learning app for the UK. The back end is built: a FastAPI API whose RAG co-pilot answers from the lessons with cited sources, using ChromaDB and local models through Ollama, while a Python calculation engine works out the numbers. The Next.js front end is in progress from my Figma designs, starting with the sign up and log in pages.',
     tech: ['Python', 'FastAPI', 'ChromaDB', 'Ollama', 'GitHub Actions', 'Figma'],
     href: 'https://github.com/Valorz1/NetValor',
   },
@@ -61,19 +61,17 @@ export const projects = [
     name: 'Home Security Lab',
   },
   {
-    title: 'The Archive',
-    tags: ['ai'],
-    label: 'Runs locally',
-    art: String.raw`  ______  ______  ______
- |      ||      ||      |
- | docs || vecs || cite |
- |______||______||______|
- ========================
-   > answer  [1] [2]`,
-    text: "A local first RAG chatbot that answers from your own documents with cited sources and similarity scores. It rewrites follow up questions using the conversation, streams its replies, and falls back to Wikipedia when your documents don't have the answer.",
-    quote: 'I ran it locally so it needs no cloud account or API costs, and so I could learn how retrieval and local models work end to end.',
-    tech: ['FastAPI', 'LlamaIndex', 'ChromaDB', 'Ollama', 'Python'],
-    href: 'https://github.com/Valorz1/rag-chatbot',
+    title: 'Chess Engine and Coach',
+    tags: ['java'],
+    label: 'C++17',
+    image: {
+      src: 'assets/projects/chess-engine.jpg',
+      alt: 'A pixel art chess game in progress, with the coach grading the last move as best beside the board',
+      position: 'object-top',
+    },
+    text: 'A pixel art chess game for Windows with a computer opponent, a coach that explains your moves and a review of each game. The computer uses alpha-beta search with a hash table, and automated tests check the rules against published move counts for seven positions. I studied Stockfish to learn how engines work, then wrote my own simpler version, with AI tools to help me debug. Piece art by Telepastelic (CC BY-NC-SA 4.0).',
+    tech: ['C++17', 'raylib', 'Alpha-beta search'],
+    href: 'https://github.com/Valorz1/Chess-Engine',
   },
   {
     title: 'Spybot',
@@ -129,6 +127,21 @@ export const projects = [
     href: 'https://brunelcs.org',
   },
   {
+    title: 'The Archive',
+    tags: ['ai'],
+    label: 'Runs locally',
+    art: String.raw`  ______  ______  ______
+ |      ||      ||      |
+ | docs || vecs || cite |
+ |______||______||______|
+ ========================
+   > answer  [1] [2]`,
+    text: "A local first RAG chatbot that answers from your own documents with cited sources and similarity scores. It rewrites follow up questions using the conversation, streams its replies, and falls back to Wikipedia when your documents don't have the answer.",
+    quote: 'I ran it locally so it needs no cloud account or API costs, and so I could learn how retrieval and local models work end to end.',
+    tech: ['FastAPI', 'LlamaIndex', 'ChromaDB', 'Ollama', 'Python'],
+    href: 'https://github.com/Valorz1/rag-chatbot',
+  },
+  {
     title: 'Simon Says for SwiftBot',
     tags: ['java'],
     label: 'Team of 10',
@@ -144,7 +157,6 @@ export const projects = [
   {
     title: 'CertCheck: staff certificate tracker',
     tags: ['design'],
-    span: 'lg:col-span-2',
     label: 'In progress',
     art: String.raw` +--------------------------+
  | cert            expires  |
